@@ -31,7 +31,7 @@ services:
   db:
     # MariaDB 11.8 as on the host (11.8.8 probed; the image is 11.8.9), the same pin in
     # e2e/stack/compose.yml, tests/support/compose.yml and ci.yml (docs/runbook-deploy.md).
-    image: mariadb:11.8@sha256:d36f18d65a0459510b8b0f643b226a6d299e3206486e2b64ff20754a6d291707
+    image: mariadb:11.8@sha256:f9c8e1499321d4fef75cd16828bfa6e64a108710ab50c27a27e27812f22afc24
     # Started as the host's server answers (probe of #2): empty sql_mode, utf8mb3
     # defaults and a session time zone other than UTC. The API sets what it needs
     # per connection (api/src/Http/Database.php), so this proves it does.
